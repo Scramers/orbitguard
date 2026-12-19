@@ -1,0 +1,6 @@
+target/
+web/node_modules/
+web/dist/
+test_snapshots/
+.DS_Store
+*.log

@@ -1,0 +1,36 @@
+{
+  "network": "testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "deployedAtUtc": "2026-12-19T09:07:27Z",
+  "accounts": {
+    "admin": "GCCNCMD3INRZ6BSYRPPRFD73X3WDH3KK4WV2HORC4BGB7U3KX7CXTLUF",
+    "recipient": "GCQPVSK5PXD4A3N77FWDUDP4OO3FLWOT62CA62VVFBNDKM4YMV3N2AT4"
+  },
+  "contracts": {
+    "orbitGuard": "CCO72KV5MLQZR54HLKWA5GNB2EWSYNFW4TCYG7FPZJPHUMEQM225LFEU",
+    "guardedTreasury": "CAAEKQXCAFG2QUA2NX5ZXAIRQ2PQVQG2E4OO23XUECBNI5HIQM4TQH7X"
+  },
+  "externalOracles": {
+    "reflectorCexDex": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+    "redstoneBtcUsd": "CA4ANRUJLWRNEY6JT46LP2O7YM2R7HJWYWWIQUPW3WQEYXTV7GHIPC3L",
+    "redstoneEthUsd": "CBCT7A5D5SBYUNXYD223N7ODZGENYJPEK32XNVWM3DJ4YFIWQGZUHWIM"
+  },
+  "transactions": {
+    "orbitGuardDeploy": "https://stellar.expert/explorer/testnet/tx/82eb0665ccd0b775fa92b6489e0a82c925d09d84e498ce5facae06ba952187ee",
+    "guardedTreasuryDeploy": "https://stellar.expert/explorer/testnet/tx/498e6a95817e7a7787bd18575df3ed9f362db72393c30d319741ae7d691426bb",
+    "orbitGuardInit": "https://stellar.expert/explorer/testnet/tx/6469ee79b9abd313605634c9cf13b8af4d6329fc9ed97b60b801bd02f3943a9b",
+    "guardedTreasuryInit": "https://stellar.expert/explorer/testnet/tx/8460dd84f20b2a0068979faa34b62c5f1593cf39f4aa6f616ddb7854cd9a89bd",
+    "vaultDeposit": "https://stellar.expert/explorer/testnet/tx/588a6628e1df2a8c52b3abd88900231565a085c87748c53e95511da963995315",
+    "healthyMultiOracleCheckBtc": "https://stellar.expert/explorer/testnet/tx/9b9891eb6d3110b832107963ca9f60e0cb18e466f01ee9c2e0db53014201a48e",
+    "guardedTreasuryTransferSuccess": "https://stellar.expert/explorer/testnet/tx/622a7dac7745ef4165a5f1603944521df5d9171983b0bee2ebc9b9264e6d8a30",
+    "rogueOracleAttackPush": "https://stellar.expert/explorer/testnet/tx/6a94aa4df86f266275feaa1e54169dec888c8b2fe739f220139eb9a61993c365",
+    "circuitBreakerTrippedEvent": "https://stellar.expert/explorer/testnet/tx/6d6f2ad651dd7755d554e4b71daaa6f852be07725bc962bc95497a3f0800515a",
+    "recoveryPureLiveCheckBtc": "https://stellar.expert/explorer/testnet/tx/8b0c3d4c9299d5e878f02ca750fa3806cb8766708350e5ae7f6aacbb59cd57ee",
+    "liveMultiOracleCheckEth": "https://stellar.expert/explorer/testnet/tx/9e3f2ef6ded70431481563ec077c735317839ba882cc8100d6729af695061f98"
+  },
+  "blockedTransferVerification": {
+    "exitCode": 1,
+    "expectedError": "Error(Contract, #5) GuardBlocked"
+  }
+}

@@ -1,0 +1,34 @@
+name: OrbitGuard CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32v1-none
+      - name: Run Soroban contract unit & integration tests
+        run: cargo test --workspace
+      - name: Check wasm32v1-none release build
+        run: cargo build --workspace --target wasm32v1-none --release
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Install & build frontend
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
